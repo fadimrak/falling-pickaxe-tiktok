@@ -1,0 +1,6 @@
+{
+  "dependencies": {
+    "tiktok-live-connector": "^2.0.6-beta2",
+    "ws": "^8.18.2"
+  }
+}
